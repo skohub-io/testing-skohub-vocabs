@@ -38,7 +38,8 @@
 
 <course> a skos:Concept;
           skos:topConceptOf <scheme> ;
-          skos:prefLabel "Kurs"@de, "Course"@en, "Cursus"@nl, "Курс"@uk, "Kurz"@cs, "Cours"@fr, "Kurs"@sv .
+          skos:prefLabel "Kurs"@de, "Course"@en, "Cursus"@nl, "Курс"@uk, "Kurz"@cs, "Cours"@fr, "Kurs"@sv ;
+          skos:example "Hochschulkurs"@de, "Volkshochschulkurs"@de, "Online-Kurs"@de .
 
 <data> a skos:Concept;
           skos:topConceptOf <scheme> ;
